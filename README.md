@@ -17,7 +17,6 @@ This repository contains different pattern-printing programs created while learn
 
 - **Language:** C++
 - **IDE:** Visual Studio Code
-- **Compiler:** GCC
 
 ## 📂 Patterns Covered
 
