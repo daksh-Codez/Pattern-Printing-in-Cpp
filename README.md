@@ -1,6 +1,6 @@
 # Pattern Printing in C++
 
-A collection of pattern-printing programs implemented in **C++**, focusing on loops, nested loops, and logical problem-solving.
+A collection of pattern-printing programs implemented in **C++**, focusing on loops, nested loops, and logical problem-solving and may use some other concepts.
 
 ## 📌 About the Project
 
